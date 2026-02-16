@@ -1,0 +1,35 @@
+{
+    "general": {
+        "actions": "Acties",
+        "create": "Aanmaken",
+        "general": "Algemeen",
+        "no": "Nee",
+        "yes": "Ja",
+        "edit": "Bewerken",
+        "delete": "Verwijderen",
+        "search": "Zoeken...",
+        "loading": "Laden...",
+        "noResults": "Geen resultaat.",
+        "filters": "Filters",
+        "sort": "Sorteren",
+        "fetching": "Ophalen...",
+        "archive": "{entity} archiveren",
+        "deleteMessage": "Weet je zeker dat je dit item wilt verwijderen?",
+        "deletedMessage": "Item is succesvol verwijderd.",
+        "savedMessage": "Item is succesvol opgeslagen.",
+        "error": "Er is iets misgegaan.",
+        "buttons": {
+            "back": "Terug",
+            "cancel": "Annuleren",
+            "delete": "Verwijderen",
+            "edit": "Bewerken",
+            "archive": "Archiveren",
+            "add": "Toevoegen",
+            "dearchive": "Dearchiveren",
+            "block": "Blokkeren",
+            "unblock": "Deblokkeren",
+            "export": "Exporteren",
+            "save": "Opslaan"
+        }
+    }
+}
