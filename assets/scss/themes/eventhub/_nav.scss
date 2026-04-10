@@ -1,21 +1,3 @@
-.breadcrumbs {
-    > .p-button {
-        &:first-of-type {
-            padding-left: 0px !important;
-        }
-    }
-}
-
-.document-browser__breadcrumb--active {
-    font-weight: 600;
-}
-.document-browser__breadcrumb {
-    color: #000;
-    opacity: 0.5;
-    svg {
-        font-size: 12px;
-    }
-}
 @media screen and (max-width: 1200px) {
     .layout-main {
         padding-bottom: 80px !important;
