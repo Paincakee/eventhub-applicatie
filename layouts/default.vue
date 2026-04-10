@@ -1,23 +1,33 @@
 <script setup>
 const nuxtApp = useNuxtApp();
 const toast = useToast();
-const { initialize } = useEntityModal();
-
-initialize(getFormComponentMap());
 
 /**
  * Handle notifications.
+ * Store the unsubscribe function so we can clean up when the layout unmounts,
+ * preventing duplicate toasts when navigating between layouts.
  */
+let unsubscribeNotification;
 onMounted(() => {
-    nuxtApp.hook('notifications:notification', (payload) => {
-        toast.add(payload);
-    });
+    unsubscribeNotification = nuxtApp.hook(
+        'notifications:notification',
+        (payload) => {
+            toast.add(payload);
+        }
+    );
+});
+onUnmounted(() => {
+    unsubscribeNotification?.();
 });
 </script>
 <template>
     <NuxtLayout name="base">
         <slot />
         <Toast />
+
+        <template #topbar-right>
+            <MenuCompanySwitcher />
+        </template>
 
         <template #global>
             <ConfirmDialog />

@@ -1,5 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 import pkg from './package.json';
+import EventHubTheme from './themes/theme';
 
 export default defineNuxtConfig({
     compatibilityDate: '2025-09-09',
@@ -29,7 +30,7 @@ export default defineNuxtConfig({
         // Keys within public, will be exposed to the client-side
         public: {
             app: {
-                name: '{{PROJECT_NAME}}',
+                name: 'Eventhub',
                 version: pkg.version,
                 url: process.env.NUXT_PUBLIC_APP_URL || '',
             },
@@ -59,6 +60,7 @@ export default defineNuxtConfig({
     primevue: {
         options: {
             ripple: true,
+            theme: EventHubTheme,
             zIndex: {
                 overlay: 1200,
             },
@@ -66,7 +68,7 @@ export default defineNuxtConfig({
     },
     css: [
         '#layers/encore-base-kit-layer/assets/scss/themes/default/theme.scss',
-        '/assets/scss/themes/project/theme.scss',
+        '/assets/scss/themes/eventhub/theme.scss',
     ],
     i18n: {
         bundle: {

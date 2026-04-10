@@ -1,5 +1,5 @@
 {
-    "name": "{{PROJECT_SLUG}}-applicatie",
+    "name": "eventhub-applicatie",
     "version": "0.0.1",
     "private": true,
     "type": "module",
@@ -16,6 +16,7 @@
     },
     "dependencies": {
         "@eslint/plugin-kit": "^0.3.4",
+        "@fortawesome/fontawesome-svg-core": "^7.2.0",
         "@fortawesome/free-solid-svg-icons": "^6.7.2",
         "@fortawesome/pro-duotone-svg-icons": "^6.7.2",
         "@fortawesome/pro-light-svg-icons": "^6.7.2",

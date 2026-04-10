@@ -1,0 +1,47 @@
+.p-inputtext:disabled,
+.p-inputgroupaddon.disabled {
+    border-color: rgba(#000, 0.1);
+}
+
+.p-inputgroupaddon {
+    &.disabled {
+        &:last-child {
+            border-inline-end: 1px solid rgba(#000, 0.1);
+        }
+    }
+}
+
+.p-inputwrapper {
+    &.p-disabled {
+        background: var(--p-inputtext-disabled-background) !important;
+        border-color: rgba(#000, 0.1);
+        .p-select-label {
+            background: var(--p-inputtext-disabled-background) !important;
+        }
+    }
+}
+
+.p-inputgroupaddon,
+.p-radiobutton-box {
+    border-color: var(--p-inputtext-border-color);
+}
+
+.p-inputgroupaddon:last-child {
+    border-inline-end: 1px solid var(--p-inputtext-border-color);
+    color: var(--p-primary-500);
+}
+
+textarea {
+    &:disabled {
+        border-color: rgba(#000, 0.1);
+    }
+}
+
+.p-checkbox-box {
+    svg {
+        display: none;
+    }
+}
+
+.country-select {
+}

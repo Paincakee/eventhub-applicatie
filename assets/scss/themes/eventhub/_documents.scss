@@ -1,0 +1,89 @@
+.certificate-detail {
+    .p-card {
+        .p-card-title {
+            border-bottom: 1px solid rgba(#000, 0.1);
+            padding-bottom: 1.25rem;
+        }
+        .back-btn {
+            background-color: var(--p-secondary-color);
+            border: 1px solid var(--p-secondary-color);
+            color: #fff;
+            &:hover:enabled {
+                background: var(--p-primary-color);
+                border-color: var(--p-primary-color);
+                color: #fff;
+            }
+        }
+    }
+}
+
+.document-browser {
+    max-width: 900px;
+}
+
+.document-browser__back-button,
+.back-btn {
+    width: 2.25rem;
+    height: 2.25rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--p-content-border-color);
+    border-radius: 50%;
+    background: #fff;
+    position: relative;
+    z-index: 2;
+    color: var(--p-text-color);
+    cursor: pointer;
+    margin-right: 0.5rem;
+    transition: all 0.25s ease-in-out;
+    &:hover:enabled {
+        background: var(--p-primary-color);
+        border-color: var(--p-primary-color);
+        color: #fff;
+    }
+
+    &:focus-visible {
+        outline: 2px solid var(--p-primary-color);
+        outline-offset: 2px;
+    }
+
+    &:disabled {
+        opacity: 0.45;
+        cursor: not-allowed;
+    }
+}
+
+.document-browser__list {
+    padding: 0rem;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+    border: none;
+}
+
+.document-browser__item,
+.supplier-item {
+    border-bottom: 1px solid var(--p-content-border-color);
+    transition: background-color 0.12s ease;
+    border-right: 0;
+    background: #fff !important;
+    border-radius: 10px !important;
+    border: 1px solid #e6eae8 !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+    cursor: pointer;
+    > div {
+        line-height: 1.5;
+    }
+    svg {
+        color: var(--p-secondary-color);
+    }
+    &:last-child {
+        border-bottom: 0;
+    }
+
+    &:hover {
+        background: var(--p-select-option-focus-background) !important;
+    }
+}

@@ -1,0 +1,28 @@
+:root {
+    --eventhub-brand-primary: #4f46e5;
+    --eventhub-brand-secondary: #7c3aed;
+    --eventhub-brand-support: #475569;
+    --eventhub-brand-accent: #f59e0b;
+    --eventhub-brand-primary-rgb: 79, 70, 229;
+    --eventhub-brand-secondary-rgb: 124, 58, 237;
+    --eventhub-brand-support-rgb: 71, 85, 105;
+}
+
+body,
+.p-component {
+    font-family:
+        'Hanken Grotesk', 'HK Grotesk', 'Segoe UI', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.display-font {
+    font-family:
+        'Montserrat', 'Hanken Grotesk', 'Segoe UI', sans-serif;
+}
+
+@import 'extensions';
