@@ -1,5 +1,4 @@
 <script setup>
-console.log('hello world');
 </script>
 
 <template>
