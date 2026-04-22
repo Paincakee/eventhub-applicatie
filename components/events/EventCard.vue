@@ -29,7 +29,8 @@ const excerpt = computed(() => {
         <template #header>
             <img
                 alt="event header"
-                class="w-full block"
+                height="14rem"
+                width="100%"
                 :src="imageUrl"
             />
         </template>
@@ -63,6 +64,7 @@ const excerpt = computed(() => {
                     </small>
 
                     <Button
+                        @click="$router.push(`/events/${event.slug}`)"
                         label="Bekijk event"
                         outlined
                         severity="secondary"
