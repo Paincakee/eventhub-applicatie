@@ -44,10 +44,29 @@
                     <small class="text-500">
                         {{ `${event.data?.max_attendees} plekken` }}
                     </small>
+                    <Tag
+                        v-if="event.data?.is_registered"
+                        severity="success"
+                        value="Je bent aangemeld"
+                    />
+                    <Button
+                        v-else
+                        @click="openRegisterDialog"
+                        label="Aanmelden"
+                        outlined
+                        severity="secondary"
+                    />
                 </div>
             </div>
         </template>
     </Card>
+
+    <EventsRegisterDialog
+        v-if="event.data"
+        v-model:visible="registerDialogVisible"
+        :event="event.data"
+        @registered="onRegistered"
+    />
 </template>
 
 <script setup>
@@ -96,6 +115,18 @@ const getEvent = () => {
         .finally(() => {
             loading.value = false;
         });
+}
+
+const registerDialogVisible = ref(false);
+
+const openRegisterDialog = () => {
+    registerDialogVisible.value = true;
+}
+
+const onRegistered = () => {
+    if (event.data) {
+        event.data.is_registered = true;
+    }
 }
 
 
